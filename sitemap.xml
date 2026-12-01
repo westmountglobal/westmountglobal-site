@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://westmountglobal.com/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://westmountglobal.com/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://westmountglobal.com/fr/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://westmountglobal.com/" />
+  </url>
+  <url>
+    <loc>https://westmountglobal.com/fr/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://westmountglobal.com/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://westmountglobal.com/fr/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://westmountglobal.com/" />
+  </url>
+  <url>
+    <loc>https://westmountglobal.com/companies/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://westmountglobal.com/companies/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://westmountglobal.com/fr/companies/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://westmountglobal.com/companies/" />
+  </url>
+  <url>
+    <loc>https://westmountglobal.com/fr/companies/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://westmountglobal.com/companies/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://westmountglobal.com/fr/companies/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://westmountglobal.com/companies/" />
+  </url>
+  <url>
+    <loc>https://westmountglobal.com/about/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://westmountglobal.com/about/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://westmountglobal.com/fr/about/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://westmountglobal.com/about/" />
+  </url>
+  <url>
+    <loc>https://westmountglobal.com/fr/about/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://westmountglobal.com/about/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://westmountglobal.com/fr/about/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://westmountglobal.com/about/" />
+  </url>
+  <url>
+    <loc>https://westmountglobal.com/contact/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://westmountglobal.com/contact/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://westmountglobal.com/fr/contact/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://westmountglobal.com/contact/" />
+  </url>
+  <url>
+    <loc>https://westmountglobal.com/fr/contact/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://westmountglobal.com/contact/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://westmountglobal.com/fr/contact/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://westmountglobal.com/contact/" />
+  </url>
+</urlset>
