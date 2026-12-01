@@ -572,3 +572,106 @@ a:focus-visible {
 .footer-mail a:hover { color: var(--gold-2); }
 
 main { flex: 1; }
+
+/* Leadership org chart */
+
+.section.leadership { padding-top: 0.75rem; }
+.section.leadership .mono-label { margin-bottom: 0.55rem; }
+.org-chart {
+  --org-line: rgba(216, 168, 88, 0.45);
+  --org-line-w: 1px;
+  margin: 0 auto;
+  max-width: 42rem;
+}
+.org-top {
+  display: flex;
+  justify-content: center;
+}
+.org-card {
+  background: rgba(14, 16, 21, 0.72);
+  border: 1px solid rgba(216, 168, 88, 0.18);
+  padding: 1.2rem 1.3rem 1.15rem;
+  text-align: center;
+  width: 100%;
+}
+.org-card h3 {
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: 1.2rem;
+  margin: 0;
+  letter-spacing: -0.02em;
+}
+.org-role {
+  margin: 0.4rem 0 0;
+  color: var(--gold);
+  font-size: 0.92rem;
+  line-height: 1.45;
+}
+.org-ceo {
+  max-width: 22rem;
+  border-color: rgba(216, 168, 88, 0.5);
+  box-shadow: 0 0 24px rgba(216, 168, 88, 0.08);
+}
+.org-ceo h3 { font-size: 1.35rem; }
+.org-connectors {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+}
+.org-stem,
+.org-drop,
+.org-bar {
+  background: var(--org-line);
+  display: block;
+}
+.org-stem,
+.org-drop {
+  width: var(--org-line-w);
+  height: 1.35rem;
+  margin: 0 auto;
+  transform-origin: top center;
+  animation: org-draw-y 0.7s ease both;
+}
+.org-bar {
+  height: var(--org-line-w);
+  width: calc(50% + 0.875rem);
+  transform-origin: center;
+  animation: org-draw-x 0.7s 0.18s ease both;
+}
+.org-reports {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 0;
+}
+.org-reports li { width: 100%; }
+.org-drop { animation-delay: 0.28s; }
+
+@media (min-width: 720px) {
+  .org-reports {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0 1.75rem;
+    align-items: start;
+  }
+}
+
+@keyframes org-draw-y {
+  from { transform: scaleY(0); opacity: 0; }
+  to { transform: scaleY(1); opacity: 1; }
+}
+@keyframes org-draw-x {
+  from { transform: scaleX(0); opacity: 0; }
+  to { transform: scaleX(1); opacity: 1; }
+}
+@media (max-width: 719px) {
+  .org-bar { display: none; }
+  .org-reports li { max-width: 22rem; margin: 0 auto; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .org-stem, .org-drop, .org-bar { animation: none; }
+}
