@@ -372,10 +372,34 @@ a:focus-visible {
 .company-grid { grid-template-columns: 1fr; }
 @media (min-width: 800px) {
   .company-grid {
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: repeat(2, 1fr);
     gap: 1.1rem;
   }
 }
+.card-head {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.9rem;
+}
+.card-mark {
+  flex: 0 0 2.6rem;
+  width: 2.6rem;
+  height: 2.6rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid rgba(216, 168, 88, 0.32);
+  background: rgba(216, 168, 88, 0.06);
+  color: var(--gold);
+}
+.card-glyph {
+  width: 1.45rem;
+  height: 1.45rem;
+  display: block;
+}
+.card-info { min-width: 0; }
+.card-info h2,
+.card-info h3 { margin: 0; }
 
 .company-card {
   position: relative;
