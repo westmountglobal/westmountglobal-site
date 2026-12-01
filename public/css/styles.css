@@ -459,26 +459,9 @@ a:focus-visible {
 }
 
 .about-grid {
-  display: grid;
-  gap: 2.25rem;
+  display: block;
+  max-width: 40rem;
 }
-@media (min-width: 720px) {
-  .about-grid {
-    grid-template-columns: 16rem 1fr;
-    gap: 3rem;
-    align-items: start;
-  }
-}
-.placeholder-frame {
-  aspect-ratio: 3 / 4;
-  border: 1px dashed rgba(216, 168, 88, 0.35);
-  background: rgba(216, 168, 88, 0.04);
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  min-height: 16rem;
-}
-.placeholder-frame .placeholder { border: 0; background: none; }
 .about-copy .role {
   margin: 0.2rem 0 0;
   font-family: var(--font-mono);
@@ -491,7 +474,10 @@ a:focus-visible {
   margin: 0;
   font-size: clamp(1.9rem, 3vw, 2.5rem);
 }
-.about-copy .placeholder + .placeholder { margin-top: 0.75rem; }
+.about-copy .bio {
+  margin: 1.15rem 0 0;
+  line-height: 1.65;
+}
 
 .contact-email {
   font-style: normal;
