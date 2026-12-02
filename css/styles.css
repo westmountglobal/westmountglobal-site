@@ -665,18 +665,34 @@ main { flex: 1; }
 }
 .org-members { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.6rem; }
 .org-name {
-  display: block;
+  display: inline;
+  white-space: nowrap;
   font-family: var(--font-display);
   font-weight: 600;
   font-size: 1.02rem;
   letter-spacing: -0.01em;
 }
 .org-title {
-  display: block;
+  display: inline;
   color: var(--muted);
   font-size: 0.86rem;
   line-height: 1.4;
 }
+.org-members li { line-height: 1.45; }
+.org-line {
+  margin: 0;
+  line-height: 1.5;
+  text-wrap: balance;
+}
+.org-line .org-name { font-size: 1.1rem; }
+.org-line .org-title {
+  font-family: var(--font-sans);
+  font-weight: 400;
+  letter-spacing: 0;
+  color: var(--gold);
+  font-size: 0.95rem;
+}
+.org-ceo .org-line .org-name { font-size: 1.25rem; }
 .org-lead { max-width: 22rem; }
 .org-aside-wrap { margin: 1.75rem auto 0; max-width: 16rem; }
 .org-aside {
@@ -701,10 +717,9 @@ main { flex: 1; }
   }
 }
 @media (min-width: 1000px) {
-  .org-teams { grid-template-columns: repeat(3, 1fr); --cols: 3; }
+  .org-teams { grid-template-columns: repeat(4, 1fr); --cols: 4; }
 }
 @media (min-width: 1200px) {
-  .org-teams { grid-template-columns: repeat(5, 1fr); --cols: 5; }
   .org-chart { position: relative; }
   .org-aside-wrap {
     position: absolute;
